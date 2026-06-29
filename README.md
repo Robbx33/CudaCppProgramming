@@ -13,3 +13,4 @@ Learning CUDA and C++ with Git.
 | `git pull` | Download changes from GitHub |
 | `git log --oneline --graph` | View history as a tree |
 | `gitk --all` | View history graphically |
+| `~/go/bin/gitk-go` | View history graphically (Modern Style)|
