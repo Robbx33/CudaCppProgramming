@@ -15,3 +15,7 @@ a.out
 Thumbs.db
 
 # Your own executables (add as you go)
+*.cu~
+
+# Personal ssh commands
+SSHQuickReference.txt
